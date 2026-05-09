@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+venv310/
+.env/
+
+# VS Code settings
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Trained models / weights
+saved_models/
+*.h5
+*.keras
+*.pt
+*.pth
+
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+temp/
+tmp/
+
+# Environment variables
+.env
+
+# Build files
+build/
+dist/
